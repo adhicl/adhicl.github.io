@@ -196,11 +196,20 @@ img { max-width: 100%; display: block; }
 .game-intro .tagline { font-size: 1.1rem; }
 
 /* Games */
+.games-category {
+  font-size: 1.4rem;
+  color: var(--color-primary);
+  margin: 0 0 20px;
+  padding-left: 12px;
+  border-left: 4px solid var(--color-accent);
+}
+
 .games-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 32px;
 }
+.games-grid + .games-category { margin-top: 56px; }
 
 .game-card {
   background: #fff;
