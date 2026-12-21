@@ -1,6 +1,6 @@
 # Security
 
-This is a static brochure site (no server, no forms, no login, no user data
+This is a static brochure site (no server, no login, no user data
 collected by us directly). The real attack surface for "defacement" is
 account takeover — GitHub, Cloudflare, or GoDaddy (registrar) — not
 application code. This doc is the working checklist for all four areas:
@@ -18,7 +18,7 @@ why it isn't the primary mechanism. If you ever change one, mirror the
 change into the other.
 
 ```
-Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; object-src 'none'; base-uri 'self'; form-action https://formsubmit.co; frame-ancestors 'none'; upgrade-insecure-requests
 ```
 `connect-src` includes the two Google Fonts origins so `<link rel=preconnect>`
 doesn't throw benign CSP console warnings.
@@ -51,7 +51,7 @@ want a safety net before enforcing.
 - Styles: local `css/style.css` + Google Fonts stylesheet, no inline `style=`.
 - Fonts: `fonts.gstatic.com`.
 - Frames: three YouTube trailers via `youtube-nocookie.com/embed/...` (index.html only).
-- Forms: none, anywhere.
+- Forms: one — the "Work with us" form on index.html, a plain HTML POST to `https://formsubmit.co` (forwards submissions by email). Hence `form-action https://formsubmit.co`.
 - No secrets/API keys anywhere in the repo.
 
 ## 2. GitHub account hardening
