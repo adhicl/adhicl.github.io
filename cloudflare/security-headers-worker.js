@@ -24,7 +24,7 @@ const CSP = [
   "connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com", // TODO: add https://cloudflareinsights.com when Cloudflare Web Analytics is enabled
   "object-src 'none'",
   "base-uri 'self'",
-  "form-action 'none'",
+  "form-action https://formsubmit.co", // "Work with us" form posts to FormSubmit
   "frame-ancestors 'none'",
   "upgrade-insecure-requests",
 ].join('; ');

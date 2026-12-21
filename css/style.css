@@ -285,6 +285,77 @@ img { max-width: 100%; display: block; }
   transform: translateY(-2px);
 }
 
+/* Work with us */
+.hire-card {
+  max-width: 680px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px 32px;
+  box-shadow: 0 4px 20px rgba(28,42,94,.08);
+}
+.hire-card p { color: var(--color-text-muted); text-align: center; }
+.hire-card .hire-lead {
+  font-size: 1.15rem;
+  color: var(--color-text);
+}
+.hire-services {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2em;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hire-services li {
+  background: var(--color-bg-alt);
+  color: var(--color-primary);
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 999px;
+}
+.hire-form {
+  display: flex;
+  flex-direction: column;
+}
+.hire-form label {
+  font-weight: 600;
+  color: var(--color-primary-dark);
+  margin-bottom: 6px;
+}
+.hire-form input,
+.hire-form textarea {
+  font: inherit;
+  color: var(--color-text);
+  padding: 12px 14px;
+  border: 2px solid #d9deec;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background: #fff;
+  width: 100%;
+}
+.hire-form textarea { resize: vertical; min-height: 140px; }
+.hire-form input:focus,
+.hire-form textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(46,65,140,.15);
+}
+.hire-form .btn {
+  align-self: center;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.hire-form .hire-honey { display: none; }
+.hire-card .hire-sent {
+  background: #e7f6ec;
+  color: #1d6b3a;
+  font-weight: 600;
+  padding: 14px 18px;
+  border-radius: 10px;
+}
+
 /* Footer */
 .site-footer {
   background: var(--color-primary-dark);

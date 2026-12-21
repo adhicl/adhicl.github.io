@@ -41,7 +41,7 @@
     <nav class="site-nav" id="siteNav">
       <a href="#top">Home</a>
       <a href="#games">Games</a>
-      <a href="#connect">Contact Us</a>
+      <a href="#hire">Contact Us</a>
     </nav>
   </div>
 </header>
@@ -137,7 +137,38 @@
     </div>
   </section>
 
-  <section id="connect" class="section">
+  <section id="hire" class="section">
+    <div class="wrap">
+      <h2 class="section-heading">Work with us</h2>
+      <div class="hire-card">
+        <p class="hire-lead">Got an idea for a game or a mobile app? We're open for commissions.</p>
+        <ul class="hire-services">
+          <li>Game development</li>
+          <li>Mobile app development</li>
+        </ul>
+        <p class="hire-sent" id="hireSent" hidden>Thanks! Your message has been sent &mdash; we'll get back to you soon.</p>
+        <form class="hire-form" action="https://formsubmit.co/adhicl@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New project inquiry from yourfavoritegamestudio.com">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://yourfavoritegamestudio.com/?sent=1#hire">
+          <input type="text" name="_honey" class="hire-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <label for="hireName">Name</label>
+          <input type="text" id="hireName" name="name" required maxlength="100" autocomplete="name">
+
+          <label for="hireEmail">Email</label>
+          <input type="email" id="hireEmail" name="email" required maxlength="200" autocomplete="email">
+
+          <label for="hireProject">Tell us about your project</label>
+          <textarea id="hireProject" name="project" required rows="6" maxlength="5000" placeholder="What do you want to build? Platform, timeline, budget, anything that helps."></textarea>
+
+          <button type="submit" class="btn btn-primary">Send inquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="connect" class="section section-alt">
     <div class="wrap">
       <h2 class="section-heading">Connect with us</h2>
       <div class="social-links">
