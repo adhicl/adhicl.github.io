@@ -348,6 +348,27 @@ img { max-width: 100%; display: block; }
   font-size: 1rem;
 }
 .hire-form .hire-honey { display: none; }
+.hire-form .btn:disabled {
+  cursor: wait;
+  opacity: .75;
+  transform: none;
+}
+.hire-form .btn.is-loading::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-right: 10px;
+  vertical-align: -0.15em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: hire-spin .7s linear infinite;
+}
+@keyframes hire-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .hire-form .btn.is-loading::before { animation-duration: 2s; }
+}
 .hire-card .hire-sent {
   background: #e7f6ec;
   color: #1d6b3a;
